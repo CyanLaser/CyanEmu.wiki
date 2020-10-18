@@ -1,5 +1,3 @@
-# Settings
-
 The main settings for CyanEmu are global and apply to all Unity projects. You can find the settings window under "Window/CyanEmu/CyanEmu Settings".
 
 # General settings
